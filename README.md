@@ -37,16 +37,22 @@ This tool uses Google's Gemini models (e.g., `gemini-3-pro-preview`) to extract 
     GEMINI_MODEL=gemini-3-pro-preview
     ```
 
+4.  (Optional) Customize the extraction prompt.
+
+    ```env
+    GEMINI_PROMPT="Your custom prompt here"
+    ```
+
 ## Usage
 
-1.  Place your PDF files in the `pdfs_to_process` folder. If the folder doesn't exist, run the script once to create it.
+1.  Place your PDF files in the `input_pdfs` folder. If the folder doesn't exist, run the script once to create it.
 2.  Run the main script:
 
     ```bash
     python main.py
     ```
 
-3.  The script will upload each PDF to Gemini, process it, and save the extracted text to the `extracted_answers` folder.
+3.  The script will upload each PDF to Gemini, process it, and save the extracted text to the `output_txts` folder.
 
 ## Output
 

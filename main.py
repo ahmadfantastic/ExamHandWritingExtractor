@@ -23,12 +23,15 @@ INPUT_FOLDER = "input_pdfs"
 OUTPUT_FOLDER = "output_txts"
 
 # 3. The Prompt to send to Gemini
-PROMPT = """
+
+DEFAULT_PROMPT = """
 Please look at this document. 
 Extract the student's handwritten answers exactly as written. 
 Also extract the checkmark ratings they selected in the rubric table.
 Format the output clearly.
 """
+
+PROMPT = os.getenv("GEMINI_PROMPT", DEFAULT_PROMPT)
 # =================================================
 
 def process_pdfs():
