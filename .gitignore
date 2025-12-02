@@ -1,0 +1,6 @@
+.env
+__pycache__
+.venv
+*.pdf
+output_txts/*.txt
+DS_Store
